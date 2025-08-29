@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+tavily-python
+groq
+langchain
+langchain-community
+python-docx
+openai>=1.40.0
